@@ -1,6 +1,6 @@
 # EOPL in [Haskell](https://www.haskell.org/)
  - Statically Typed Purely Functional Definitional Interpreters for [*Essentials of Programming Languages*](https://github.com/mwand/eopl3) 
- - [APLAS 2026](https://link.springer.com/chapter/10.1007/978-981-92-8387-3_10): [Extended Paper](https://github.com/kwanghoon/Lecture_EOPL/blob/master/doc/aplas2026extended.pdf) and
+ - [APLAS 2026](https://link.springer.com/chapter/10.1007/978-981-92-8387-3_10): [arXiv](https://arxiv.org/abs/2611.22748) and
             [Talk](https://kwanghoon.github.io/paper/APLAS2026Talk.pdf)
 
 ### 개요
